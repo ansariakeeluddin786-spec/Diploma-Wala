@@ -1,3 +1,6 @@
+## 🌐 Live Demo
+
+[Open Diploma-Wala](https://diploma-wala-vukzkc4njdajj9ggogdtn8a.streamlit.app)
 Diploma-Wala
 
 Education, Notes, Classes and Student Learning Platform
