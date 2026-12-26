@@ -223,14 +223,15 @@ elif menu == "Scholarship":
     st.info("Check eligibility and deadlines on the official portals.")
 
 elif menu == "Founder":
-    st.title("Founder & Developer")
-   st.image("founder.jpeg", width=200)
-    st.header("Akeeluddin Ansari")
-    st.write("Founder of Diploma Wala")
-    st.write("B.Tech Student — Electronics and Communication Engineering")
-    st.write("Aligarh Muslim University (AMU)")
-    st.subheader("Vision")
-    st.write("To make quality education and study resources accessible to every Diploma student.")
+        st.title("Founder & Developer")
+        st.image("founder.jpeg", width=200)
+        st.header("Akeeluddin Ansari")
+        st.write("Founder of Diploma Wala")
+        st.write("B.Tech Student – Electronics and Communication Engineering")
+        st.write("Aligarh Muslim University (AMU)")
+        st.write("Location: Shahjahanpur, Uttar Pradesh")
+        st.subheader("Vision")
+        st.write("To make quality education and study resources accessible to every Diploma student.")
 
 elif menu == "Admin Panel" and user["role"] == "admin":
     st.title("⚙️ Admin Panel")
