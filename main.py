@@ -224,7 +224,7 @@ elif menu == "Scholarship":
 
 elif menu == "Founder":
     st.title("Founder & Developer")
-    st.image("images/founder.jpeg", width=200)
+   st.image("founder.jpeg", width=200)
     st.header("Akeeluddin Ansari")
     st.write("Founder of Diploma Wala")
     st.write("B.Tech Student — Electronics and Communication Engineering")
